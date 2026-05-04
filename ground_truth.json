@@ -1,0 +1,148 @@
+{
+  "AAPL_Q1_2024": {
+    "ticker": "AAPL",
+    "quarter": "Q1",
+    "year": 2024,
+    "note": "Apple fiscal Q2 FY2024 (Jan-Mar 2024), 8-K filed May 2024",
+    "fields": {
+      "revenue":            { "value": 90753,  "unit": "USD_millions" },
+      "gross_profit":       { "value": 42270,  "unit": "USD_millions" },
+      "operating_income":   { "value": 27902,  "unit": "USD_millions" },
+      "net_income":         { "value": 23636,  "unit": "USD_millions" },
+      "eps_diluted":        { "value": 1.53,   "unit": "USD_per_share" },
+      "yoy_revenue_growth": { "value": -4.3,   "unit": "percent" },
+      "gross_margin_pct":   { "value": 46.6,   "unit": "percent" }
+    }
+  },
+  "AAPL_Q2_2024": {
+    "ticker": "AAPL",
+    "quarter": "Q2",
+    "year": 2024,
+    "note": "Apple fiscal Q3 FY2024 (Apr-Jun 2024), 8-K filed Aug 2024",
+    "fields": {
+      "revenue":            { "value": 85777,  "unit": "USD_millions" },
+      "gross_profit":       { "value": 39669,  "unit": "USD_millions" },
+      "operating_income":   { "value": 26508,  "unit": "USD_millions" },
+      "net_income":         { "value": 21448,  "unit": "USD_millions" },
+      "eps_diluted":        { "value": 1.40,   "unit": "USD_per_share" },
+      "yoy_revenue_growth": { "value": 4.9,    "unit": "percent" },
+      "gross_margin_pct":   { "value": 46.3,   "unit": "percent" }
+    }
+  },
+  "MSFT_Q1_2024": {
+    "ticker": "MSFT",
+    "quarter": "Q1",
+    "year": 2024,
+    "note": "Microsoft fiscal Q3 FY2024 (Jan-Mar 2024), 8-K filed Apr 2024",
+    "fields": {
+      "revenue":            { "value": 61858,  "unit": "USD_millions" },
+      "gross_profit":       { "value": 42440,  "unit": "USD_millions" },
+      "operating_income":   { "value": 27570,  "unit": "USD_millions" },
+      "net_income":         { "value": 21939,  "unit": "USD_millions" },
+      "eps_diluted":        { "value": 2.94,   "unit": "USD_per_share" },
+      "yoy_revenue_growth": { "value": 17.0,   "unit": "percent" },
+      "gross_margin_pct":   { "value": 68.6,   "unit": "percent" }
+    }
+  },
+  "MSFT_Q2_2024": {
+    "ticker": "MSFT",
+    "quarter": "Q2",
+    "year": 2024,
+    "note": "Microsoft fiscal Q4 FY2024 (Apr-Jun 2024), 8-K filed Jul 2024",
+    "fields": {
+      "revenue":            { "value": 64727,  "unit": "USD_millions" },
+      "gross_profit":       { "value": 45000,  "unit": "USD_millions" },
+      "operating_income":   { "value": 28725,  "unit": "USD_millions" },
+      "net_income":         { "value": 22036,  "unit": "USD_millions" },
+      "eps_diluted":        { "value": 2.95,   "unit": "USD_per_share" },
+      "yoy_revenue_growth": { "value": 15.2,   "unit": "percent" },
+      "gross_margin_pct":   { "value": 69.5,   "unit": "percent" }
+    }
+  },
+  "AMZN_Q1_2024": {
+    "ticker": "AMZN",
+    "quarter": "Q1",
+    "year": 2024,
+    "note": "Amazon Q1 2024 (Jan-Mar 2024), 8-K filed Apr 2024",
+    "fields": {
+      "revenue":            { "value": 143313, "unit": "USD_millions" },
+      "gross_profit":       { "value": 73527,  "unit": "USD_millions" },
+      "operating_income":   { "value": 15307,  "unit": "USD_millions" },
+      "net_income":         { "value": 10431,  "unit": "USD_millions" },
+      "eps_diluted":        { "value": 0.98,   "unit": "USD_per_share" },
+      "yoy_revenue_growth": { "value": 12.5,   "unit": "percent" },
+      "gross_margin_pct":   { "value": 51.3,   "unit": "percent" }
+    }
+  },
+  "AMZN_Q2_2024": {
+    "ticker": "AMZN",
+    "quarter": "Q2",
+    "year": 2024,
+    "note": "Amazon Q2 2024 (Apr-Jun 2024), 8-K filed Aug 2024",
+    "fields": {
+      "revenue":            { "value": 148355, "unit": "USD_millions" },
+      "gross_profit":       { "value": 76533,  "unit": "USD_millions" },
+      "operating_income":   { "value": 14670,  "unit": "USD_millions" },
+      "net_income":         { "value": 13485,  "unit": "USD_millions" },
+      "eps_diluted":        { "value": 1.26,   "unit": "USD_per_share" },
+      "yoy_revenue_growth": { "value": 10.1,   "unit": "percent" },
+      "gross_margin_pct":   { "value": 51.6,   "unit": "percent" }
+    }
+  },
+  "JNJ_Q1_2024": {
+    "ticker": "JNJ",
+    "quarter": "Q1",
+    "year": 2024,
+    "note": "Johnson & Johnson Q1 2024 (Jan-Mar 2024)",
+    "fields": {
+      "revenue":            { "value": 21381,  "unit": "USD_millions" },
+      "operating_income":   { "value": 5060,   "unit": "USD_millions" },
+      "net_income":         { "value": 3553,   "unit": "USD_millions" },
+      "eps_diluted":        { "value": 1.35,   "unit": "USD_per_share" },
+      "yoy_revenue_growth": { "value": 2.3,    "unit": "percent" },
+      "gross_margin_pct":   { "value": 68.5,   "unit": "percent" }
+    }
+  },
+  "JNJ_Q2_2024": {
+    "ticker": "JNJ",
+    "quarter": "Q2",
+    "year": 2024,
+    "note": "Johnson & Johnson Q2 2024 (Apr-Jun 2024)",
+    "fields": {
+      "revenue":            { "value": 22447,  "unit": "USD_millions" },
+      "operating_income":   { "value": 6088,   "unit": "USD_millions" },
+      "net_income":         { "value": 4694,   "unit": "USD_millions" },
+      "eps_diluted":        { "value": 1.93,   "unit": "USD_per_share" },
+      "yoy_revenue_growth": { "value": 4.3,    "unit": "percent" },
+      "gross_margin_pct":   { "value": 69.2,   "unit": "percent" }
+    }
+  },
+  "WMT_Q1_2024": {
+    "ticker": "WMT",
+    "quarter": "Q1",
+    "year": 2024,
+    "note": "Walmart fiscal Q1 FY2025 (Feb-Apr 2024), 8-K filed May 2024",
+    "fields": {
+      "revenue":            { "value": 161508, "unit": "USD_millions" },
+      "operating_income":   { "value": 6819,   "unit": "USD_millions" },
+      "net_income":         { "value": 5370,   "unit": "USD_millions" },
+      "eps_diluted":        { "value": 0.63,   "unit": "USD_per_share" },
+      "yoy_revenue_growth": { "value": 6.0,    "unit": "percent" },
+      "gross_margin_pct":   { "value": 24.9,   "unit": "percent" }
+    }
+  },
+  "WMT_Q2_2024": {
+    "ticker": "WMT",
+    "quarter": "Q2",
+    "year": 2024,
+    "note": "Walmart fiscal Q2 FY2025 (May-Jul 2024), 8-K filed Aug 2024",
+    "fields": {
+      "revenue":            { "value": 169338, "unit": "USD_millions" },
+      "operating_income":   { "value": 7940,   "unit": "USD_millions" },
+      "net_income":         { "value": 4487,   "unit": "USD_millions" },
+      "eps_diluted":        { "value": 0.56,   "unit": "USD_per_share" },
+      "yoy_revenue_growth": { "value": 4.8,    "unit": "percent" },
+      "gross_margin_pct":   { "value": 24.7,   "unit": "percent" }
+    }
+  }
+}
